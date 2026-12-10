@@ -1,0 +1,2 @@
+# Uses only the Python standard library. Tkinter is included with the standard
+# Windows Python installer.
